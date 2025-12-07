@@ -1,0 +1,27 @@
+# Few-shot异常检测项目依赖
+# 安装命令: pip install -r requirements.txt
+
+# 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 图像处理
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# 科学计算
+numpy>=1.24.0
+
+# 工具库
+tqdm>=4.65.0
+
+# 可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 监控和日志
+tensorboard>=2.13.0
+
+# 可选依赖 (用于Zero-shot CLIP模型)
+# 如果只训练Few-shot模型，可以不安装
+# transformers>=4.30.0

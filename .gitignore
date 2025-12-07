@@ -1,0 +1,70 @@
+# ============================
+#  Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# ============================
+#  Jupyter Notebooks
+# ============================
+.ipynb_checkpoints/
+*.ipynb
+
+# ============================
+#  Training / Outputs
+# ============================
+outputs/
+checkpoints/
+logs/
+runs/
+
+# ============================
+#  Local Data (DO NOT TRACK)
+# ============================
+data/
+subset_data/
+datasets/
+*.tar
+*.zip
+*.gz
+
+# Large model weights
+*.pth
+*.pt
+*.ckpt
+
+# ============================
+#  IDE / Editor
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================
+#  System Files
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+#  Temporary Files
+# ============================
+*.log
+*.tmp
+tmp/
+temp/
+
+# ============================
+#  Python Virtual Envs
+# ============================
+venv/
+.env/
+.venv/
